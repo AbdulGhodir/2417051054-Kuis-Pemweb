@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis Pemweb</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section>
+        <img src="itachi.jpg" alt="logo">
+        <div class="title-container">
+            <span class="title">Selamat Datang</span>
+            <span class="subtitle">Silakan masukkan data untuk masuk</span>
+        </div>
+        <form action="submit.php" method="post" target="_blank">
+            <div class="input-container">
+                <label for="">Email</label>
+                <input type="email" name="email" id="email" placeholder="Masukkan email">
+            </div>
+
+            <div class="input-container">
+                <label for="">Nama</label>
+                <input type="text" name="name" id="name" placeholder="Masukkan nama">
+            </div>
+            
+            <div class="input-container">
+                <label for="">Password</label>
+                <input type="password" name="password" id="password" placeholder="Masukkan password">
+            </div>
+
+            <div class="checkbox">
+                <div>
+                    <input type="checkbox">
+                    <label for="checkbox">Ingat saya</label>
+                </div>
+                <a href="#">Lupa password?</a>
+            </div>
+
+            <button type="submit">Masuk</button>
+        </form>
+    </section>
+</body>
+</html>
